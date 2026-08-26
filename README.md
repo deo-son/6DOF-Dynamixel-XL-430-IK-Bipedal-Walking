@@ -36,7 +36,7 @@ The robot comprises 3 degrees of freedom per leg designed for planar walking and
 * **Solution:** I inserted weights into the empty space inside the foot design to keep the foot flat and firmly pressed against the floor
 
 ### 2. Direct Teaching over Manual Angle Heuristics
-* **Approach:** Instead of manually specifying predefined theoretical joint angles—which often neglect real-world factors like friction, backlash, and mass imbalance—realistic joint profiles were captured via **direct kinesthetic teaching** (manually manipulating the passive robot into stable key poses).
+* **Approach:** Instead of manually specifying predefined theoretical joint angles realistic joint profiles were captured via **direct teaching** (manually manipulating the passive robot into stable poses).
 * **Trajectory Interpolation:** Captured keyframes were interpolated across a 5-stage Finite State Machine (FSM) using a cosine-based smooth step function to eliminate kinematic jerks:
   $$q(t) = q_{\text{start}} + (q_{\text{end}} - q_{\text{start}}) \times \frac{1 - \cos(\pi \cdot t / N)}{2}$$
 
