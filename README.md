@@ -32,10 +32,10 @@ The robot comprises 3 degrees of freedom per leg designed for planar walking and
 ## 💡Troubleshooting
 
 ### 1. Counterweight Integration for Lateral Balance
-* **Problem:** When rotating the ankle roll joint for lateral weight shifting, the elevated Center of Mass (CoM) caused the stance foot to tilt, resulting in the torso floating off the ground and losing stable surface contact.
-* **Solution:** Leveraged the hollow internal cavity of the foot frame to embed ballast counterweights. This lowered the overall CoM and ensured flat, continuous ground contact during single-support phases.
+* **Problem:** Without enough downward pressure on the foot edges, the stance foot tilted when rotating the ankle roll joint.
+* **Solution:** I inserted weights into the empty space inside the foot design to keep the foot flat and firmly pressed against the floor
 
-### 2. Direct Kinesthetic Teaching over Manual Angle Heuristics
+### 2. Direct Teaching over Manual Angle Heuristics
 * **Approach:** Instead of manually specifying predefined theoretical joint angles—which often neglect real-world factors like friction, backlash, and mass imbalance—realistic joint profiles were captured via **direct kinesthetic teaching** (manually manipulating the passive robot into stable key poses).
 * **Trajectory Interpolation:** Captured keyframes were interpolated across a 5-stage Finite State Machine (FSM) using a cosine-based smooth step function to eliminate kinematic jerks:
   $$q(t) = q_{\text{start}} + (q_{\text{end}} - q_{\text{start}}) \times \frac{1 - \cos(\pi \cdot t / N)}{2}$$
