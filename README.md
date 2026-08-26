@@ -19,10 +19,17 @@ The robot comprises 3 degrees of freedom per leg designed for planar walking and
   * Position P-Gain: Adjusted to `2500` (Address 84) to provide sufficient torque for reaching the target position under the robot's physical load
 * **Controller:** OpenRB-150 / PC Serial Interface (Python Dynamixel SDK)
 * **Baud Rate & Protocol:** 57,600 bps / Protocol 2.0 with Sync Read/Write
+* **Mapping & Direction Definition**
+
+| Joint Name | Left Leg ID | Right Leg ID | Direction Sign (Left / Right) |
+| :--- | :---: | :---: | :---: |
+| **Thigh (Hip Pitch)** | ID 1 | ID 2 | `+1` / `-1` |
+| **Calf (Knee Pitch)** | ID 3 | ID 4 | `-1` / `+1` |
+| **Ankle (Ankle Roll)** | ID 5 | ID 6 | `+1` / `-1` |
 
 ---
 
-## 💡 Engineering Log & Troubleshooting
+## 💡Troubleshooting
 
 ### 1. Counterweight Integration for Lateral Balance
 * **Problem:** When rotating the ankle roll joint for lateral weight shifting, the elevated Center of Mass (CoM) caused the stance foot to tilt, resulting in the torso floating off the ground and losing stable surface contact.
