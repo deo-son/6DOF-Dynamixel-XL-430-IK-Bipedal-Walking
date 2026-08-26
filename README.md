@@ -42,5 +42,17 @@ The robot comprises 3 degrees of freedom per leg designed for planar walking and
 
 ---
 
+## ⚙️ Customization & Execution Workflow
+
+* The 5-stage FSM sequence is arbitrarily defined and can be freely modified or reconfigured directly in the source code.
+  
+### Usage
+1. **`GetJointAngle.py` (Pose Capture)**:
+   * Run this script to manually manipulate the robot into desired poses and read the corresponding joint angles.
+2. **`KinematicsWalking.py` (Locomotion Execution)**:
+   * Update the Target poses in this script with the captured angle values from `GetJointAngle.py`, then run it to execute the walking routine.
+
+---
+
 ## 🔗 Documentation
 * **Detailed Technical Log:** [Notion Project Page](https://app.notion.com/p/6-DOF-Bipedal-Robot-Inverse-Kinematics-3990b766915680fe853fd2366789cd57)
