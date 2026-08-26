@@ -1,6 +1,6 @@
 # 6-DOF Bipedal Robot Forward Kinematics Walking
 
-An implementation of forward kinematics trajectory generation and multi-joint synchronization for a 6-DOF bipedal robot using direct kinesthetic teaching.
+An implementation of forward kinematics trajectory generation and multi-joint synchronization for a 6-DOF bipedal robot using direct teaching.
 
 ---
 
@@ -19,7 +19,7 @@ The robot comprises 3 degrees of freedom per leg designed for planar walking and
   * Position P-Gain: Adjusted to `2500` (Address 84) to provide sufficient torque for reaching the target position under the robot's physical load
 * **Controller:** OpenRB-150 / PC Serial Interface (Python Dynamixel SDK)
 * **Baud Rate & Protocol:** 57,600 bps / Protocol 2.0 with Sync Read/Write
-* **Mapping & Direction Definition**
+* **Motor Direction Definition**
 
 | Joint Name | Left Leg ID | Right Leg ID | Direction Sign (Left / Right) |
 | :--- | :---: | :---: | :---: |
