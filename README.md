@@ -1,5 +1,9 @@
 # Forward Kinematics Bipedal Walking
 
+< Theory >
+* Forward Kinematics
+---
+
 < 6DoF >
 * Ankle Joint (Roll)
 * Knee Joint (Pitch)
@@ -9,10 +13,6 @@
 < Hardware >
 * XL 430 w250
 * OpenRB-150
----
-
-< Theory >
-* Forward Kinematics
 ---
 
 < Trial and Error >
